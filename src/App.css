@@ -1005,3 +1005,680 @@ footer {
     align-items: flex-start;
   }
 }
+
+/* =====================================
+   DEVMATES PROJECT DETAILS PAGE
+===================================== */
+
+.project-details-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 35px 25px 80px;
+  color: #172033;
+}
+
+.details-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+/* Back Navigation */
+
+.back-link {
+  display: inline-block;
+  text-decoration: none;
+  color: #68758a;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  transition: 0.2s;
+}
+
+.back-link:hover {
+  color: #3867f4;
+}
+
+/* Hero Section */
+
+.details-hero {
+  background: #ffffff;
+  border: 1px solid #e8edf3;
+  border-radius: 15px;
+  padding: 40px;
+  margin-bottom: 25px;
+}
+
+.details-hero h1 {
+  font-size: 36px;
+  font-weight: 750;
+  letter-spacing: -1px;
+  margin: 12px 0;
+  color: #172033;
+}
+
+.details-hero>p {
+  color: #748094;
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 750px;
+}
+
+.details-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid #edf0f5;
+}
+
+.details-author strong {
+  display: block;
+  font-size: 14px;
+}
+
+.details-author span {
+  display: block;
+  font-size: 12px;
+  color: #9299a8;
+  margin-top: 4px;
+}
+
+/* Main Layout */
+
+.details-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 25px;
+  align-items: start;
+}
+
+.details-main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Content Cards */
+
+.details-card {
+  background: #ffffff;
+  border: 1px solid #e8edf3;
+  border-radius: 13px;
+  padding: 27px;
+}
+
+.details-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.details-card-heading h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #172033;
+}
+
+.details-card-heading>span {
+  color: #9299a8;
+  font-size: 11px;
+}
+
+/* Description */
+
+.details-description {
+  color: #748094;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* Skills */
+
+.details-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.details-skills span {
+  padding: 9px 14px;
+  border-radius: 7px;
+  background: #f0f3ff;
+  color: #3867f4;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Team Overview */
+
+.team-overview {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.team-overview-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px;
+  background: #f8fafc;
+  border: 1px solid #edf0f5;
+  border-radius: 9px;
+}
+
+.overview-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf2ff;
+  border-radius: 9px;
+  font-size: 19px;
+}
+
+.team-overview-item strong {
+  display: block;
+  font-size: 16px;
+  color: #172033;
+}
+
+.team-overview-item span {
+  display: block;
+  font-size: 11px;
+  color: #8994a6;
+  margin-top: 4px;
+}
+
+/* Sidebar */
+
+.details-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sidebar-label {
+  color: #9299a8;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1.2px;
+}
+
+/* Join Card */
+
+.join-card h2 {
+  font-size: 21px;
+  line-height: 1.4;
+  margin: 17px 0 10px;
+}
+
+.join-card>p {
+  color: #748094;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.join-info {
+  margin: 23px 0;
+  border-top: 1px solid #edf0f5;
+}
+
+.join-info>div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 13px 0;
+  border-bottom: 1px solid #edf0f5;
+  gap: 10px;
+}
+
+.join-info span {
+  color: #8994a6;
+  font-size: 12px;
+}
+
+.join-info strong {
+  color: #30394d;
+  font-size: 12px;
+  text-align: right;
+}
+
+/* Join Button */
+
+.details-join-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #3867f4;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.details-join-btn:hover {
+  background: #244ed0;
+  transform: translateY(-2px);
+}
+
+.join-note {
+  display: block;
+  text-align: center;
+  color: #9299a8;
+  font-size: 11px;
+  margin-top: 13px;
+}
+
+/* Creator Profile */
+
+.creator-profile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.creator-avatar.large {
+  width: 52px;
+  height: 52px;
+  font-size: 21px;
+}
+
+.creator-profile h3 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.creator-profile span {
+  color: #9299a8;
+  font-size: 12px;
+}
+
+/* Bottom Section */
+
+.details-bottom {
+  margin-top: 25px;
+  padding: 35px;
+  background: #edf2ff;
+  border: 1px solid #dfe7ff;
+  border-radius: 13px;
+  text-align: center;
+}
+
+.details-bottom h2 {
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.details-bottom p {
+  color: #748094;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.details-bottom a {
+  display: inline-block;
+  color: #3867f4;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Not Found */
+
+.project-not-found {
+  max-width: 600px;
+  margin: 100px auto;
+  padding: 40px;
+  background: white;
+  border: 1px solid #e8edf3;
+  border-radius: 13px;
+  text-align: center;
+}
+
+.project-not-found a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #3867f4;
+  text-decoration: none;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+
+  .details-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .details-sidebar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .project-details-page {
+    padding: 25px 16px 50px;
+  }
+
+  .details-hero {
+    padding: 25px 20px;
+  }
+
+  .details-hero h1 {
+    font-size: 27px;
+  }
+
+  .details-card {
+    padding: 21px;
+  }
+
+  .details-sidebar {
+    display: flex;
+  }
+
+  .team-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .details-bottom {
+    padding: 27px 18px;
+  }
+
+}
+
+/* =================================
+   DEVMATES ABOUT PAGE
+================================= */
+
+.about-page {
+    background: #f8fafc;
+    color: #172033;
+}
+
+/* Hero */
+
+.about-hero {
+    max-width: 1100px;
+    margin: auto;
+    padding: 110px 25px 120px;
+    text-align: center;
+}
+
+.about-label,
+.about-section-label {
+    color: #3867f4;
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 1.5px;
+}
+
+.about-hero h1 {
+    max-width: 850px;
+    margin: 25px auto;
+    font-size: 56px;
+    line-height: 1.15;
+    letter-spacing: -2px;
+    font-weight: 800;
+}
+
+.about-hero h1 span {
+    color: #3867f4;
+}
+
+.about-hero > p {
+    max-width: 680px;
+    margin: auto;
+    color: #748094;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.about-hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.about-primary-btn,
+.about-secondary-btn {
+    padding: 14px 23px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.about-primary-btn {
+    background: #3867f4;
+    color: white;
+}
+
+.about-secondary-btn {
+    background: white;
+    color: #172033;
+    border: 1px solid #e5eaf1;
+}
+
+/* Story */
+
+.about-story {
+    background: white;
+    padding: 95px 25px;
+    text-align: center;
+}
+
+.about-story h2 {
+    max-width: 750px;
+    margin: 22px auto;
+    font-size: 36px;
+    line-height: 1.35;
+    letter-spacing: -1px;
+}
+
+.about-story h2 span {
+    color: #3867f4;
+}
+
+.about-story p {
+    max-width: 720px;
+    margin: 18px auto;
+    color: #748094;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Mission */
+
+.about-mission {
+    max-width: 1100px;
+    margin: auto;
+    padding: 100px 25px;
+    text-align: center;
+}
+
+.about-mission h2 {
+    max-width: 750px;
+    margin: 22px auto;
+    font-size: 38px;
+    line-height: 1.3;
+}
+
+.about-mission p {
+    max-width: 680px;
+    margin: auto;
+    color: #748094;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Features */
+
+.about-features {
+    background: white;
+    padding: 95px 25px;
+    text-align: center;
+}
+
+.about-features > h2 {
+    font-size: 34px;
+    margin: 20px 0 45px;
+}
+
+.about-feature-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.about-feature-card {
+    padding: 30px 23px;
+    text-align: left;
+    background: #f8fafc;
+    border: 1px solid #e8edf3;
+    border-radius: 12px;
+    transition: 0.25s;
+}
+
+.about-feature-card:hover {
+    transform: translateY(-5px);
+    border-color: #3867f4;
+}
+
+.about-feature-card > span {
+    color: #3867f4;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.about-feature-card h3 {
+    font-size: 17px;
+    margin: 22px 0 12px;
+}
+
+.about-feature-card p {
+    color: #748094;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Vision */
+
+.about-vision {
+    max-width: 900px;
+    margin: auto;
+    padding: 100px 25px;
+    text-align: center;
+}
+
+.about-vision h2 {
+    font-size: 38px;
+    margin: 22px 0;
+}
+
+.about-vision p {
+    color: #748094;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.about-vision h3 {
+    color: #3867f4;
+    font-size: 20px;
+    margin-top: 30px;
+}
+
+/* CTA */
+
+.about-cta {
+    margin: 0 auto 70px;
+    max-width: 1100px;
+    padding: 65px 25px;
+    text-align: center;
+    background: #edf2ff;
+    border: 1px solid #dfe7ff;
+    border-radius: 15px;
+}
+
+.about-cta h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about-cta p {
+    color: #748094;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.about-cta a {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #3867f4;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+
+    .about-feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-hero h1 {
+        font-size: 43px;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .about-hero {
+        padding: 75px 20px;
+    }
+
+    .about-hero h1 {
+        font-size: 35px;
+    }
+
+    .about-hero-buttons {
+        flex-direction: column;
+    }
+
+    .about-feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-story h2,
+    .about-mission h2,
+    .about-vision h2 {
+        font-size: 28px;
+    }
+
+    .about-features > h2 {
+        font-size: 27px;
+    }
+
+    .about-cta {
+        margin: 0 15px 40px;
+    }
+
+}

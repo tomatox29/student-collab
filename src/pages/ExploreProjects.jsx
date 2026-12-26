@@ -1,7 +1,10 @@
 import { useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import projects from '../data/projects'
 
 function ExploreProjects() {
+    const navigate = useNavigate()
+
     const [search, setSearch] = useState('')
     const [activeCategory, setActiveCategory] = useState('All')
     const [followedAuthors, setFollowedAuthors] = useState([])
@@ -34,6 +37,10 @@ function ExploreProjects() {
                 ? previous.filter((name) => name !== author)
                 : [...previous, author]
         )
+    }
+
+    const openProject = (id) => {
+        navigate(`/project/${id}`)
     }
 
     return (
@@ -101,7 +108,23 @@ function ExploreProjects() {
 
                 {filteredProjects.length > 0 ? (
                     filteredProjects.map((project) => (
-                        <article className="dev-project-card" key={project.id}>
+                        <article
+                            className="dev-project-card"
+                            key={project.id}
+                            role="link"
+                            tabIndex={0}
+                            onClick={() => openProject(project.id)}
+                            onKeyDown={(event) => {
+                                if (
+                                    event.key === 'Enter' ||
+                                    event.key === ' '
+                                ) {
+                                    event.preventDefault()
+                                    openProject(project.id)
+                                }
+                            }}
+                            style={{ cursor: 'pointer' }}
+                        >
 
                             {/* Creator Information */}
                             <div className="project-creator">
@@ -120,7 +143,10 @@ function ExploreProjects() {
                                             ? 'follow-btn following'
                                             : 'follow-btn'
                                     }
-                                    onClick={() => toggleFollow(project.author)}
+                                    onClick={(event) => {
+                                        event.stopPropagation()
+                                        toggleFollow(project.author)
+                                    }}
                                 >
                                     {followedAuthors.includes(project.author)
                                         ? 'Following'
@@ -169,11 +195,13 @@ function ExploreProjects() {
 
                                 <button
                                     className="request-join-btn"
-                                    onClick={() =>
+                                    onClick={(event) => {
+                                        event.stopPropagation()
+
                                         alert(
                                             'Project joining will be available after we build authentication.'
                                         )
-                                    }
+                                    }}
                                 >
                                     Request to Join →
                                 </button>
@@ -188,6 +216,7 @@ function ExploreProjects() {
                         <p>
                             Try searching with another keyword or category.
                         </p>
+
                         <button
                             onClick={() => {
                                 setSearch('')

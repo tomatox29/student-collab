@@ -1,24 +1,26 @@
 import './App.css'
 import { Routes, Route, Link } from 'react-router-dom'
 import ExploreProjects from './pages/ExploreProjects'
+import ProjectDetails from './pages/ProjectDetails'
+import About from './pages/About'
 
 function Home() {
   return (
     <>
       <section className="hero-section" id="home">
         <div className="badge">
-          ✨ Built for student creators
+          Build Ideas. Find Talent. Create Impact.
         </div>
 
         <h1>
-          Great ideas deserve
+          Ideas Are Everywhere.
           <br />
-          <span>great teammates.</span>
+          <span>Great Teammates Aren’t. Find Yours.</span>
         </h1>
 
         <p>
-          Connect with talented students, find your perfect
-          collaborators and turn your ideas into real projects.
+          Discover talent, build meaningful connections,
+          and create something extraordinary together.
         </p>
 
         <div className="hero-buttons">
@@ -74,7 +76,7 @@ function Home() {
       </section>
 
       <footer>
-        <p>© 2026 DevMates. Made for student creators.</p>
+        <p>© 2026 DevMates.</p>
       </footer>
     </>
   )
@@ -91,7 +93,7 @@ function App() {
         <div className="nav-links">
           <Link to="/">Home</Link>
           <Link to="/explore">Explore Projects</Link>
-          <Link to="/#about">About</Link>
+          <Link to="/about">About</Link>
         </div>
 
         <div className="nav-buttons">
@@ -103,6 +105,8 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/explore" element={<ExploreProjects />} />
+        <Route path="/project/:id" element={<ProjectDetails />} />
+        <Route path="/about" element={<About />} />
       </Routes>
     </div>
   )
